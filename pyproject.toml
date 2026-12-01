@@ -1,5 +1,5 @@
 [project]
-name = "dnnl-notes"
+name = "dnnl-notebooks"
 version = "2026.11.01.dev0"
 keywords = [
     "deep learning",

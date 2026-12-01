@@ -565,7 +565,7 @@ wheels = [
 ]
 
 [[package]]
-name = "dnnl-notes"
+name = "dnnl-notebooks"
 version = "2026.11.1.dev0"
 source = { virtual = "." }
 dependencies = [
