@@ -1,6 +1,6 @@
 # dnnl-notebooks
 
-[![Python](https://img.shields.io/badge/Python-3.14-blue)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.15-blue)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.15.0-ee4c2c?logo=pytorch)](https://pytorch.org/)
 [![Transformers](https://img.shields.io/badge/Transformers-5.20.0-ffcc00?logo=huggingface)](https://huggingface.co/docs/transformers/index)
 
