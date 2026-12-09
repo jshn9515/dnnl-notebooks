@@ -6,11 +6,14 @@
   "timezone": "America/New_York",
   "assignees": ["jshn9515"],
   "addLabels": ["dependencies", "python"],
+  "vulnerabilityAlerts": {
+    "enabled": true
+  },
   "packageRules": [
     {
-      "description": "Ignore patch and minor updates for GitHub Actions",
+      "description": "Ignore patch updates for GitHub Actions",
       "matchManagers": ["github-actions"],
-      "matchUpdateTypes": ["patch", "minor"],
+      "matchUpdateTypes": ["patch"],
       "enabled": false
     }
   ]
