@@ -62,7 +62,7 @@ dependencies = [
 
     # Other utilities
     "gdown>=6.3.0,<7.0.0",
-    "pyyaml==6.0.4",
+    "pyyaml==6.0.5",
 
     # DNNL subpackage
     "dnnlpy[rl]>=2026.10.2"
